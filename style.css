@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    color: #00d4ff;
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00d4ff;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 30px;
+}
+
+.score-player, .score-computer {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: 2px solid #00d4ff;
+}
+
+.score-player h2, .score-computer h2 {
+    color: #00d4ff;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.score-player p, .score-computer p {
+    color: #ffff00;
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+.score-divider {
+    color: #00d4ff;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+#pongCanvas {
+    display: block;
+    background: #0f3460;
+    border: 3px solid #00d4ff;
+    margin: 0 auto;
+    box-shadow: 0 0 20px #00d4ff;
+}
+
+.controls {
+    color: #00d4ff;
+    margin-top: 20px;
+    font-size: 1.1em;
+}
